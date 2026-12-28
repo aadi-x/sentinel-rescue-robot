@@ -71,4 +71,4 @@ async def observe(meta:str=Form(...),image:UploadFile=File(...)):
         cur=con.execute("INSERT INTO observations (created_at,robot_id,latitude,longitude,battery_pct,temperature_c,transcript,detections,critical_score,priority) VALUES (:created_at,:robot_id,:latitude,:longitude,:battery_pct,:temperature_c,:transcript,:detections,:critical_score,:priority)",event|{"detections":json.dumps(ds)}); event["id"]=cur.lastrowid
     await broadcast(event); return event
 
-# end of the app
+# end of the app Thanks for using 
